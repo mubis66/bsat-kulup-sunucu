@@ -1,1 +1,2 @@
+drwxrwxr-x 2 lenovot470 kulup 4096 Dec 19 18:32 /srv/kulup
 kulup:x:1001:lenovot470
